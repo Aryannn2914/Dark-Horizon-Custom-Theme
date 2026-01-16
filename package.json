@@ -1,0 +1,21 @@
+{
+  "name": "dark-horizon-theme",
+  "displayName": "Dark Horizon",
+  "description": "Combination of Dark Horizon and Dark Modern",
+  "version": "0.0.1",
+  "publisher": "Godlike",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+      "themes": [
+        {
+          "label": "Dark Horizon",
+          "description": "Custom Default",
+          "uiTheme": "vs-dark",
+          "path": "./themes/dark-horizon.json"
+        }
+      ]
+  }
+}
